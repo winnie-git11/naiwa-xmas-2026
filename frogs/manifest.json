@@ -1,0 +1,422 @@
+{
+  "updated": "2026-12-24",
+  "note": "非商用粉丝二创；奶蛙素材版权归原作者及权利人所有。",
+  "frogs": [
+    {
+      "name": "下班蛙",
+      "id": "work",
+      "pool": "work",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/work.webp",
+        "charm": "charms/work.webp",
+        "anim": "frogs/work-anim.webp",
+        "gif": "gif/work.gif"
+      },
+      "width": 480,
+      "height": 480,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/01_下班蛙.png"
+      },
+      "anim": {
+        "width": 480,
+        "height": 480,
+        "frames": 41,
+        "durationMs": 4083,
+        "loop": 0,
+        "motion": "抱着绿植蹑手蹑脚下班"
+      },
+      "approved": "奶蛙16只_静态确认版/01_下班蛙.png"
+    },
+    {
+      "name": "出拳蛙",
+      "id": "punch",
+      "pool": "work",
+      "rarity": "R",
+      "files": {
+        "poster": "frogs/punch.webp",
+        "charm": "charms/punch.webp",
+        "anim": "frogs/punch-anim.webp",
+        "gif": "gif/punch.gif"
+      },
+      "width": 768,
+      "height": 768,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/02_出拳蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 100,
+        "durationMs": 3124,
+        "loop": 0,
+        "motion": "提拳护脸，转肩送拳，屈肘回防"
+      },
+      "approved": "奶蛙16只_静态确认版/02_出拳蛙.png"
+    },
+    {
+      "name": "干饭蛙",
+      "id": "eat",
+      "pool": "food",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/eat.webp",
+        "charm": "charms/eat.webp",
+        "anim": "frogs/eat-anim.webp",
+        "gif": "gif/eat.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/03_干饭蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 96,
+        "durationMs": 3999,
+        "loop": 0,
+        "motion": "扒起一口饭，米饭少一块，闭嘴嚼嚼"
+      },
+      "approved": "奶蛙16只_静态确认版/03_干饭蛙.png"
+    },
+    {
+      "name": "吨吨蛙",
+      "id": "drink",
+      "pool": "food",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/drink.webp",
+        "charm": "charms/drink.webp",
+        "anim": "frogs/drink-anim.webp",
+        "gif": "gif/drink.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/04_吨吨蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 36,
+        "durationMs": 2399,
+        "loop": 0,
+        "motion": "抬桶大口吞咽，水泡上浮"
+      },
+      "approved": "奶蛙16只_静态确认版/04_吨吨蛙.png"
+    },
+    {
+      "name": "躺平蛙",
+      "id": "lie",
+      "pool": "emo",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/lie.webp",
+        "charm": "charms/lie.webp",
+        "anim": "frogs/lie-anim.webp",
+        "gif": "gif/lie.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/05_躺平蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 64,
+        "durationMs": 3800,
+        "loop": 0,
+        "motion": "闭眼躺平，轻轻打呼"
+      },
+      "approved": "奶蛙16只_静态确认版/05_躺平蛙.png"
+    },
+    {
+      "name": "惊鸿一瞥蛙",
+      "id": "peek",
+      "pool": "emo",
+      "rarity": "R",
+      "files": {
+        "poster": "frogs/peek.webp",
+        "charm": "charms/peek.webp",
+        "anim": "frogs/peek-anim.webp",
+        "gif": "gif/peek.gif"
+      },
+      "width": 640,
+      "height": 960,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/06_惊鸿一瞥蛙.png"
+      },
+      "anim": {
+        "width": 400,
+        "height": 600,
+        "frames": 36,
+        "durationMs": 2399,
+        "loop": 0,
+        "motion": "侧身回眸，眼里闪光"
+      },
+      "approved": "奶蛙16只_静态确认版/06_惊鸿一瞥蛙.png"
+    },
+    {
+      "name": "社恐蛙",
+      "id": "shy",
+      "pool": "social",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/shy.webp",
+        "charm": "charms/shy.webp",
+        "anim": "frogs/shy-anim.webp",
+        "gif": "gif/shy.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/07_社恐蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 36,
+        "durationMs": 2399,
+        "loop": 0,
+        "motion": "低头戳戳手指"
+      },
+      "approved": "奶蛙16只_静态确认版/07_社恐蛙.png"
+    },
+    {
+      "name": "显眼包蛙",
+      "id": "party",
+      "pool": "social",
+      "rarity": "R",
+      "files": {
+        "poster": "frogs/party.webp",
+        "charm": "charms/party.webp",
+        "anim": "frogs/party-anim.webp",
+        "gif": "gif/party.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/08_显眼包蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 107,
+        "durationMs": 4320,
+        "loop": 0,
+        "motion": "正脸蹦近，贴到镜头前歪头眨眼比耶"
+      },
+      "approved": "奶蛙16只_静态确认版/08_显眼包蛙.png"
+    },
+    {
+      "name": "熬夜蛙",
+      "id": "late",
+      "pool": "night",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/late.webp",
+        "charm": "charms/late.webp",
+        "anim": "frogs/late-anim.webp",
+        "gif": "gif/late.gif"
+      },
+      "width": 1254,
+      "height": 1254,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/09_熬夜蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 76,
+        "durationMs": 3800,
+        "loop": 0,
+        "motion": "托腮打盹，咖啡冒热气"
+      },
+      "approved": "奶蛙16只_静态确认版/09_熬夜蛙.png"
+    },
+    {
+      "name": "赖床蛙",
+      "id": "bed",
+      "pool": "night",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/bed.webp",
+        "charm": "charms/bed.webp",
+        "anim": "frogs/bed-anim.webp",
+        "gif": "gif/bed.gif"
+      },
+      "width": 1254,
+      "height": 1254,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/10_赖床蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 87,
+        "durationMs": 3999,
+        "loop": 0,
+        "motion": "伸手按停闹钟，闭眼接着睡"
+      },
+      "approved": "奶蛙16只_静态确认版/10_赖床蛙.png"
+    },
+    {
+      "name": "狂笑蛙",
+      "id": "laugh",
+      "pool": "chaos",
+      "rarity": "N",
+      "files": {
+        "poster": "frogs/laugh.webp",
+        "charm": "charms/laugh.webp",
+        "anim": "frogs/laugh-anim.webp",
+        "gif": "gif/laugh.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/11_狂笑蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 65,
+        "durationMs": 3250,
+        "loop": 0,
+        "motion": "抱头后仰，嘴巴一张一合笑到停不下"
+      },
+      "approved": "奶蛙16只_静态确认版/11_狂笑蛙.png"
+    },
+    {
+      "name": "卡住蛙",
+      "id": "stuck",
+      "pool": "chaos",
+      "rarity": "R",
+      "files": {
+        "poster": "frogs/stuck.webp",
+        "charm": "charms/stuck.webp",
+        "anim": "frogs/stuck-anim.webp",
+        "gif": "gif/stuck.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/12_卡住蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 58,
+        "durationMs": 2900,
+        "loop": 0,
+        "motion": "抓住花环用力挣扎，急得冒汗"
+      },
+      "approved": "奶蛙16只_静态确认版/12_卡住蛙.png"
+    },
+    {
+      "name": "圣诞奶蛙",
+      "id": "santa",
+      "pool": "hidden",
+      "rarity": "SSR",
+      "files": {
+        "poster": "frogs/santa.webp",
+        "charm": "charms/santa.webp",
+        "anim": "frogs/santa-anim.webp",
+        "gif": "gif/santa.gif"
+      },
+      "width": 768,
+      "height": 768,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/13_圣诞奶蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 87,
+        "durationMs": 4599,
+        "loop": 0,
+        "motion": "偷瞄礼物，跟你对视愣一下，眯眼笑着蹬腿"
+      },
+      "approved": "奶蛙16只_静态确认版/13_圣诞奶蛙.png"
+    },
+    {
+      "name": "来财蛙",
+      "id": "money",
+      "pool": "hidden",
+      "rarity": "SSR",
+      "files": {
+        "poster": "frogs/money.webp",
+        "charm": "charms/money.webp",
+        "anim": "frogs/money-anim.webp",
+        "gif": "gif/money.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/14_来财蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 72,
+        "durationMs": 3600,
+        "loop": 0,
+        "motion": "看见钞票，惊讶张嘴，笑逐颜开"
+      },
+      "approved": "奶蛙16只_静态确认版/14_来财蛙.png"
+    },
+    {
+      "name": "奶神",
+      "id": "god",
+      "pool": "hidden",
+      "rarity": "UR",
+      "files": {
+        "poster": "frogs/god.webp",
+        "charm": "charms/god.webp",
+        "anim": "frogs/god-anim.webp",
+        "gif": "gif/god.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/15_奶神.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 62,
+        "durationMs": 3100,
+        "loop": 0,
+        "motion": "云上歪头闭眼，轻轻振翅"
+      },
+      "approved": "奶蛙16只_静态确认版/15_奶神.png"
+    },
+    {
+      "name": "放空蛙",
+      "id": "relax",
+      "pool": "hidden",
+      "rarity": "SSR",
+      "files": {
+        "poster": "frogs/relax.webp",
+        "charm": "charms/relax.webp",
+        "anim": "frogs/relax-anim.webp",
+        "gif": "gif/relax.gif"
+      },
+      "width": 640,
+      "height": 640,
+      "source": {
+        "reference": "奶蛙16只_静态确认版/16_放空蛙.png"
+      },
+      "anim": {
+        "width": 512,
+        "height": 512,
+        "frames": 155,
+        "durationMs": 3900,
+        "loop": 0,
+        "motion": "坐在礁石上吹风，身边叶子飘、海浪涌"
+      },
+      "approved": "奶蛙16只_静态确认版/16_放空蛙.png"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#03173f">
+<title>奶蛙盲盒圣诞树 · 叫醒 16 只奶蛙</title>
+<meta name="description" content="选一个今天的状态，点摇一摇随机掉下一只神秘礼盒拆奶蛙：新蛙挂树、重复变奶糖、三次相遇解锁更多祝福，还能把两只奶蛙碰一碰凑 CP 合签。点亮整棵树，生成你的今日三蛙签阵，和朋友合盘！">
+<meta property="og:type" content="website">
+<meta property="og:title" content="奶蛙盲盒圣诞树 · 有只奶蛙想见你">
+<meta property="og:description" content="16 只奶蛙，16 种快乐。摇一摇随机掉下一只神秘礼盒，拆一份圣诞盲盒，生成你的三蛙签阵，和朋友合盘。">
+<meta property="og:image" content="./art/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="抱头狂笑的奶蛙和雪夜里的盲盒圣诞树">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="奶蛙盲盒圣诞树">
+<meta name="twitter:description" content="告诉奶蛙你今天怎么了，点摇一摇随机拆开一只神秘礼盒，收下它给你的圣诞祝福，生成三蛙签阵和朋友合盘。">
+<meta name="twitter:image" content="./art/share.jpg">
+<link rel="icon" href="art/icon.png">
+<link rel="preload" as="image" href="art/night.webp">
+<link rel="preload" as="image" href="art/tree.webp">
+<link rel="stylesheet" href="snow.css">
+<script src="deck.js" defer></script>
+<script src="tree.js?motion=6" defer></script>
+</head>
+<body>
+<div class="scene" id="scene">
+<div class="night" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<header>
+<button class="progress" id="progress" type="button">
+  <img src="art/ruby.webp" alt="">
+  <span><span class="numbers"><span id="progressText"></span><strong id="number">0</strong><small>/ 16</small></span><span class="bar"><span id="fill"></span></span></span>
+</button>
+<nav>
+<button id="daily"></button>
+<button id="album"></button>
+<button id="sound" class="circle"></button>
+<button id="language" class="circle"></button>
+</nav>
+</header>
+<main>
+<section class="intro">
+ <h1><img id="titleImg" src="art/title.webp" alt="奶蛙盲盒圣诞树"><span id="titleEn" hidden>Milk Frog<br><em>Gift Tree</em></span></h1>
+ <p id="hint" aria-live="polite"></p>
+</section>
+<section class="stage" id="stage">
+ <div class="night mobile-night" aria-hidden="true"></div>
+ <div class="pine" id="pine">
+   <img class="pine-img" id="pineImg" src="art/tree.webp" alt="">
+   <div id="lights" aria-hidden="true"></div>
+   <button id="star"><img src="art/star.webp" alt=""></button>
+   <div id="gifts"></div>
+ </div>
+</section>
+<section class="controls">
+ <div class="question"><i></i><span id="question"></span><i></i></div>
+ <div class="moods" id="moods"></div>
+ <div class="tools">
+  <button class="tool" id="sugar" type="button"></button>
+  <button class="tool" id="pact" type="button"></button>
+ </div>
+ <button class="gold" id="draw"></button>
+</section>
+</main>
+<footer><span id="credit"></span></footer>
+<div id="candy" aria-hidden="true"></div>
+<img hidden id="candyArt" src="art/milk-candy.webp" alt="" fetchpriority="low">
+</div>
+<dialog id="dialog"><div id="panel"></div></dialog>
+<div id="toast" role="status"></div>
+<audio id="pop" src="audio/reveal.mp3" preload="auto"></audio>
+<audio id="chorus" src="audio/finale.mp3" preload="auto"></audio>
+</body></html>
